@@ -1,6 +1,6 @@
 cask "hams" do
-  version "0.1.0"
-  sha256 "7077000f113d69f67053f41a0edf03fe24f59ea570f7a44cc1ff350a5ad81d54"
+  version "0.2.0"
+  sha256 "ba05d9ef1698b3dac3410c2f0e98c01648ad0f444f696c202807d311d9115b6e"
 
   url "https://github.com/nadermasri/hams/releases/download/v#{version}/Hams-#{version}.zip"
   name "Hams"
@@ -13,8 +13,8 @@ cask "hams" do
   end
 
   auto_updates true
-  depends_on macos: :tahoe
   depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Hams.app"
 
