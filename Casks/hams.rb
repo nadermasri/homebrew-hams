@@ -1,10 +1,10 @@
 cask "hams" do
-  version "0.2.1"
-  sha256 "a3480619c3e781b7ecad0e52d2857d2ea5efe5308658412aa8bbc499bfb86f92"
+  version "0.2.2"
+  sha256 "834a4ad52da09d96dec48a2791fe384c013f3b6427f94aa7de132a46c86ac94e"
 
   url "https://github.com/nadermasri/hams/releases/download/v#{version}/Hams-#{version}.zip"
   name "Hams"
-  desc "AI note-taker for classes and calls, with a discreet interview copilot"
+  desc "AI note-taker for classes and calls, with interview practice"
   homepage "https://github.com/nadermasri/hams"
 
   livecheck do
