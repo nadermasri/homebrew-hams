@@ -1,6 +1,6 @@
 cask "hams" do
-  version "0.2.2"
-  sha256 "834a4ad52da09d96dec48a2791fe384c013f3b6427f94aa7de132a46c86ac94e"
+  version "0.2.3"
+  sha256 "d77ba74c2743e70e0544c5fca99f8f1ea286d85ee10351bd39a74209ed7eb54b"
 
   url "https://github.com/nadermasri/hams/releases/download/v#{version}/Hams-#{version}.zip"
   name "Hams"
