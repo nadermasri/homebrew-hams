@@ -1,6 +1,6 @@
 cask "hams" do
-  version "0.2.5"
-  sha256 "dcdb081c21cae8c1c7bc1a3f2ce40c70b2bbe9b08af4f934da3ea8aa9e22e754"
+  version "0.2.6"
+  sha256 "3191247da0ddaa2fa05f189b2ec9125d3683350c61361a4426ad7f88a1597c1e"
 
   url "https://github.com/nadermasri/hams/releases/download/v#{version}/Hams-#{version}.zip"
   name "Hams"
@@ -24,6 +24,7 @@ cask "hams" do
     "~/Library/Application Support/Hams",
     "~/Library/Caches/app.hams.mac",
     "~/Library/HTTPStorages/app.hams.mac",
+    "~/Library/LaunchAgents/app.hams.mac.login.plist",
     "~/Library/Preferences/app.hams.mac.plist",
   ]
 end
